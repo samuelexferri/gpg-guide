@@ -1,12 +1,12 @@
 # Samuele Ferri
 
 <p align="center">
-<img src="https://github.com/samuelexferri/gpg-guide/blob/master/images/lock.png" width="200">
+<img src="https://github.com/samuelexferri/gpg-guide/blob/main/images/lock.png" width="200">
 </p>
 
 A simple guide to GNU Privacy Guard enriched from various sources
 
-See [gpg-guide.md](https://github.com/samuelexferri/gpg-guide/blob/master/gpg-guide.md)!
+See [gpg-guide.md](https://github.com/samuelexferri/gpg-guide/blob/main/gpg-guide.md)!
 
 ![alt text](https://img.shields.io/badge/Language-English-infomrmational?style=for-the-badge)
 
