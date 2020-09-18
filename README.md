@@ -8,7 +8,7 @@ A simple guide to GNU Privacy Guard enriched from various sources
 
 See [gpg-guide.md](https://github.com/samuelexferri/gpg-guide/blob/main/gpg-guide.md)!
 
-![alt text](https://img.shields.io/badge/Language-English-infomrmational?style=for-the-badge)
+![alt text](https://img.shields.io/badge/Language-English-informational?style=for-the-badge)
 
 ## Authors
 
